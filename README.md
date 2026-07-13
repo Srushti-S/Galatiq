@@ -25,9 +25,9 @@ is capped and can only add caution.
 
 ## Why it matters
 
-Acme loses roughly $2M a year to manual invoice processing, with a 30% error rate and a
-five-day cycle. This runs the same invoices in seconds and stops the ones that would cost
-money.
+Manual invoice review is slow and leaky: a batch that takes a finance team days to clear
+can still let a padded total or a duplicate slip through. This runs the same batch in
+seconds and stops the invoices that would cost money.
 
 Over the 20 sample invoices it pays the 8 legitimate ones ($44,475) and holds back
 $196,310.80 that would otherwise have gone out on fraud, duplicates, over-orders, and bad
